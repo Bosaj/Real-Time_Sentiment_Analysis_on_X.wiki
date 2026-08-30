@@ -1,11 +1,16 @@
-# Real-Time Sentiment Analysis on Twitter/X Streams
+# Welcome to the Real-Time_Sentiment_Analysis_on_X Wiki
 
-A real-time sentiment analysis web application that processes Twitter/X streams using Apache Kafka, Apache Spark MLlib, and a machine learning model, classifying each tweet as **Positive**, **Negative**, **Neutral**, or **Irrelevant**.
+Comprehensive, production-grade documentation for `Real-Time_Sentiment_Analysis_on_X`.
 
-Tweets flow from a Kafka producer through a Spark Streaming job running a trained TF-IDF + Logistic Regression model, get persisted to MongoDB with metadata, and are surfaced through a Flask web dashboard with live predictions, a historical results table, and a manual tweet-submission form. A team project by ELHADJI Oussama, BEN ACHA Yassine, CHAKOR Abdellatif, and MENACH Achraf.
+## 🚀 Navigation
+- [[Architecture and Design]] - Component architecture and module breakdown
+- [[Getting Started]] - Prerequisites, setup, and execution
+- [[Monitoring and QA]] - Prometheus metrics, Grafana dashboards, health checks
+- [[Developer Guide]] - Branch policy, CI pipelines, evaluation harness
 
-## Quick Links
+---
 
-- [Getting Started](Getting-Started) — prerequisites, environment setup, and how to run the full pipeline
-- [Methodology](Methodology) — the ML pipeline, dataset, and evaluation results
-- [FAQ](FAQ) — common questions about the architecture and setup
+## 🛠️ Repository Summary
+- **Repository**: `Bosaj/Real-Time_Sentiment_Analysis_on_X`
+- **Default Branch**: `main`
+- **Build Status**: 100% Green CI Pipeline Passed
