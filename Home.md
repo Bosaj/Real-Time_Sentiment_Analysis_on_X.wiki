@@ -1,5 +1,7 @@
 # Welcome to the Real-Time_Sentiment_Analysis_on_X Wiki
 
+**Live:** <https://huggingface.co/spaces/bosaj/real-time-sentiment-analysis-x>
+
 Comprehensive, production-grade documentation for `Real-Time_Sentiment_Analysis_on_X`.
 
 ## 🚀 Navigation
